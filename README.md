@@ -10,7 +10,6 @@ Các skill mình viết và dùng cho việc của mình, để công khai cho b
 | [research-y-tuong-quoc-te](skills/research-y-tuong-quoc-te/SKILL.md) | Tìm ý tưởng sản phẩm, thị trường quốc tế |
 | [social-listening-viet-nam](skills/social-listening-viet-nam/SKILL.md) | Nghe người dùng Việt khen gì, chê gì về một sản phẩm |
 | [social-listening-quoc-te](skills/social-listening-quoc-te/SKILL.md) | Nghe người dùng quốc tế khen gì, chê gì về một sản phẩm |
-| [research-content-win](skills/research-content-win/SKILL.md) | Tìm nội dung đang win và bóc ra concept để làm theo |
 | [copywriting-vn](skills/copywriting-vn/SKILL.md) | Viết quảng cáo, bài bán hàng tiếng Việt |
 | [copywriting-mastery](skills/copywriting-mastery/SKILL.md) | Khung copywriting đầy đủ cho trang bán hàng, lời chào hàng |
 
